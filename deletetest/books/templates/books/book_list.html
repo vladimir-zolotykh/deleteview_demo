@@ -1,0 +1,10 @@
+<h1>Books</h1>
+
+<ul>
+    {% for book in books %}
+    <li>
+        {{ book }}
+        <a href="{% url 'book-delete' book.pk %}">Delete</a>
+    </li>
+    {% endfor %}
+</ul>
